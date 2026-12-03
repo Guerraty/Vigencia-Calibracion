@@ -866,12 +866,12 @@ const HERRAMIENTAS = [
   {
     "nombre": "Manómetro",
     "asset": "357860303GSE",
-    "ppm": "C-PU-001",
+    "ppm": "C-PU-002",
     "pn": "Q8451",
     "sn": "GM 2010-303",
     "nsn": "6685-DE-004-7657",
-    "intervaloDias": 180,
-    "ultimaCalibracion": "2026-05-19",
+    "intervaloDias": 365,
+    "ultimaCalibracion": "2026-11-30",
     "proximaCalibracion": "2026-11-11",
     "rango": "0-6000 PSI"
   },
