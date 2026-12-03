@@ -4007,8 +4007,8 @@ const HERRAMIENTAS = [
     "sn": "G53-TI-004",
     "nsn": "5210-00-887-3903",
     "intervaloDias": 365,
-    "ultimaCalibracion": "2025-11-27",
-    "proximaCalibracion": "2026-11-27",
+    "ultimaCalibracion": "INSERVIBLE",
+    "proximaCalibracion": "INSERVIBLE",
     "rango": "0 / 0.1 in",
     "certificado": "Certificados/21938I004GSE.pdf"
   },
