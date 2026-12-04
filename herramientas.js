@@ -1851,7 +1851,7 @@ const HERRAMIENTAS = [
     "intervaloDias": 90,
     "ultimaCalibracion": "2026-10-28",
     "proximaCalibracion": "2026-11-24",
-    "rango": "0-175 LB/IN"
+    "rango": "0-175 LB/FT"
   },
   {
     "nombre": "Llave de Torque",
